@@ -48,10 +48,22 @@ void reverse_text() {
     (void)rev;
 }
 
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
 extern "C" int clever_willow();
-extern "C" void gentle_signal();
-extern "C" void prime_orbit();
-extern "C" void sable_haven();
+extern "C" void ivory_cove();
+extern "C" void noble_fjord();
 
 int main() {
     count_bits();
@@ -60,8 +72,9 @@ int main() {
     cube_value();
     divisor_count();
     reverse_text();
-    gentle_signal();
-    prime_orbit();
-    sable_haven();
+    digit_count();
+    midpoint_value();
+    ivory_cove();
+    noble_fjord();
     return clever_willow();
 }
